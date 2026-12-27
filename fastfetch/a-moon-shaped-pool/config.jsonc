@@ -1,0 +1,119 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "kitty-icat",
+    "source": "$HOME/.config/fastfetch/a-moon-shaped-pool/a-moon-shaped-pool.png",
+    "width": 38,
+    "height": 19,
+    "padding": { "top": 3, "left": 0, "right": 3, "bottom": 12 },
+  },
+  "display": {
+    "separator": " ",
+  },
+  "modules": [
+    { "type": "custom", "format": "" },
+    { "type": "custom", "format": "" },
+
+    // --- Hardware (bright white, like the moon) ---
+    {
+      "type": "custom",
+      "format": "{#38;2;245;245;245}┌───────────────── Hardware ─────────────────┐",
+    },
+    {
+      "type": "cpu",
+      "key": " ├─ \uf4bc ",
+      "keyColor": "38;2;245;245;245",
+      "outputColor": "38;2;200;200;200",
+    },
+    {
+      "type": "gpu",
+      "key": " ├─ 󰍛 ",
+      "keyColor": "38;2;245;245;245",
+      "outputColor": "38;2;200;200;200",
+    },
+    {
+      "type": "memory",
+      "key": " ├─ 󰘚 ",
+      "keyColor": "38;2;245;245;245",
+      "outputColor": "38;2;200;200;200",
+    },
+    {
+      "type": "disk",
+      "key": " └─ 󰋊 ",
+      "keyColor": "38;2;245;245;245",
+      "outputColor": "38;2;200;200;200",
+    },
+    {
+      "type": "custom",
+      "format": "{#38;2;245;245;245}└────────────────────────────────────────────┘",
+    },
+
+    // --- Software (silver, like the marbled ink) ---
+    {
+      "type": "custom",
+      "format": "{#38;2;140;140;140}┌───────────────── Software ─────────────────┐",
+    },
+    {
+      "type": "os",
+      "key": " ├─ 󰌽 ",
+      "keyColor": "38;2;140;140;140",
+      "outputColor": "38;2;200;200;200",
+    },
+    {
+      "type": "kernel",
+      "key": " ├─ \uf17c ",
+      "keyColor": "38;2;140;140;140",
+      "outputColor": "38;2;200;200;200",
+    },
+    {
+      "type": "wm",
+      "key": " ├─ 󰨇 ",
+      "keyColor": "38;2;140;140;140",
+      "outputColor": "38;2;200;200;200",
+    },
+    {
+      "type": "terminal",
+      "key": " ├─ 󰞷 ",
+      "keyColor": "38;2;140;140;140",
+      "outputColor": "38;2;200;200;200",
+    },
+    {
+      "type": "shell",
+      "key": " ├─ 󰞷 ",
+      "keyColor": "38;2;140;140;140",
+      "outputColor": "38;2;200;200;200",
+    },
+    {
+      "type": "uptime",
+      "key": " └─ 󰅐 ",
+      "keyColor": "38;2;140;140;140",
+      "outputColor": "38;2;200;200;200",
+    },
+    {
+      "type": "custom",
+      "format": "{#38;2;140;140;140}└────────────────────────────────────────────┘",
+    },
+
+    // --- Media (charcoal, dimmer than the others) ---
+    {
+      "type": "custom",
+      "format": "{#38;2;95;95;95}┌────────────────── Media ───────────────────┐",
+    },
+    {
+      "type": "media",
+      "key": " ├─ 󰝚 ",
+      "keyColor": "38;2;95;95;95",
+      "outputColor": "38;2;200;200;200",
+    },
+    {
+      "type": "player",
+      "key": " └─ 󰲸 ",
+      "keyColor": "38;2;95;95;95",
+      "outputColor": "38;2;200;200;200",
+    },
+    {
+      "type": "custom",
+      "format": "{#38;2;95;95;95}└────────────────────────────────────────────┘",
+    },
+  ],
+}

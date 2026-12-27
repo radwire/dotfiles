@@ -1,0 +1,41 @@
+[[mgr.prepend_keymap]]
+on = "M"
+run = "plugin mount"
+desc = "Mount manager"
+
+[[mgr.prepend_keymap]]
+on = ["c", "a"]
+run = "plugin compress 7z"
+desc = "Archive selected files as 7z"
+
+[[mgr.prepend_keymap]]
+on = ["c", "x"]
+run = '''shell --block -- archive=%h; name=$(basename "$archive"); name=${name%.*}; name=${name%.tar}; case "$archive" in *.tar|*.tar.*|*.tgz) mkdir -p "$name" && bsdtar -xf "$archive" -C "$name" ;; *) 7z x "$archive" -o"$name" -spe ;; esac'''
+desc = "Extract archive into folder"
+
+[[mgr.prepend_keymap]]
+on = ["c", "z"]
+run = "shell '7z a -tzip .zip %s' --cursor=11 --interactive"
+desc = "Create zip from selected files with 7z"
+
+[[mgr.prepend_keymap]]
+on = "C"
+run = "shell --block -- nvim ."
+desc = "Open cwd in nvim"
+
+[[mgr.prepend_keymap]]
+on = ["g", "p"]
+run = "cd ~/Pictures"
+desc = "Go to ~/Pictures"
+
+[[mgr.prepend_keymap]]
+on = ["g", "v"]
+run = "cd ~/Videos"
+desc = "Go to ~/Videos"
+
+# BEGIN PRIVATE
+[[mgr.prepend_keymap]]
+on = ["g", "l"]
+run = "cd ~/lab"
+desc = "Go to ~/lab"
+# END PRIVATE

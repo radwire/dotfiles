@@ -1,0 +1,153 @@
+[mgr]
+cwd = { fg = "#ffffff", bold = true }
+
+hovered = { bg = "#292929", bold = true }
+preview_hovered = { bg = "#292929" }
+
+find_keyword = { fg = "#0e0e0e", bg = "#cfcfcf", bold = true }
+find_position = { fg = "#707070" }
+
+marker_copied = { fg = "#a0a0a0", bg = "#a0a0a0" }
+marker_cut = { fg = "#525252", bg = "#525252" }
+marker_marked = { fg = "#ffffff", bg = "#ffffff" }
+marker_selected = { fg = "#e0e0e0", bg = "#e0e0e0" }
+
+tab_active = { fg = "#0e0e0e", bg = "#cfcfcf", bold = true }
+tab_inactive = { fg = "#707070", bg = "#1d1d1d" }
+tab_width = 1
+
+border_symbol = "│"
+border_style = { fg = "#3a3a3a" }
+
+count_copied = { fg = "#0e0e0e", bg = "#a0a0a0" }
+count_cut = { fg = "#0e0e0e", bg = "#707070" }
+count_selected = { fg = "#0e0e0e", bg = "#cfcfcf" }
+
+[tabs]
+active = { fg = "#0e0e0e", bg = "#cfcfcf", bold = true }
+inactive = { fg = "#707070", bg = "#1d1d1d" }
+
+[mode]
+normal_main = { fg = "#0e0e0e", bg = "#cfcfcf", bold = true }
+normal_alt = { fg = "#cfcfcf", bg = "#292929" }
+
+select_main = { fg = "#0e0e0e", bg = "#ffffff", bold = true }
+select_alt = { fg = "#cfcfcf", bg = "#292929" }
+
+unset_main = { fg = "#0e0e0e", bg = "#a0a0a0", bold = true }
+unset_alt = { fg = "#cfcfcf", bg = "#292929" }
+
+[status]
+overall = { fg = "#cfcfcf" }
+sep_left = { open = "", close = "" }
+sep_right = { open = "", close = "" }
+
+perm_sep = { fg = "#525252" }
+perm_type = { fg = "#ffffff" }
+perm_read = { fg = "#b8b8b8" }
+perm_write = { fg = "#e0e0e0" }
+perm_exec = { fg = "#a0a0a0" }
+
+progress_label = { fg = "#cfcfcf", bold = true }
+progress_normal = { fg = "#cfcfcf", bg = "#292929" }
+progress_error = { fg = "#ffffff", bg = "#525252" }
+
+[which]
+cols = 3
+mask = { bg = "#0e0e0e" }
+cand = { fg = "#ffffff", bold = true }
+rest = { fg = "#707070" }
+desc = { fg = "#cfcfcf" }
+separator = "  "
+separator_style = { fg = "#525252" }
+
+[confirm]
+border = { fg = "#3a3a3a" }
+title = { fg = "#cfcfcf", bold = true }
+body = { fg = "#cfcfcf" }
+list = { fg = "#cfcfcf" }
+btn_yes = { fg = "#0e0e0e", bg = "#cfcfcf", bold = true }
+btn_no = { fg = "#cfcfcf" }
+btn_labels = ["  [Y]es  ", "  (N)o  "]
+
+[spot]
+border = { fg = "#3a3a3a" }
+title = { fg = "#cfcfcf", bold = true }
+tbl_col = { fg = "#b8b8b8" }
+tbl_cell = { fg = "#0e0e0e", bg = "#cfcfcf" }
+
+[notify]
+title_info = { fg = "#cfcfcf" }
+title_warn = { fg = "#e0e0e0", bold = true }
+title_error = { fg = "#ffffff", bold = true }
+
+[pick]
+border = { fg = "#3a3a3a" }
+active = { fg = "#ffffff", bg = "#292929", bold = true }
+inactive = { fg = "#cfcfcf" }
+
+[input]
+border = { fg = "#3a3a3a" }
+title = { fg = "#cfcfcf" }
+value = { fg = "#cfcfcf" }
+selected = { bg = "#333333" }
+
+[cmp]
+border = { fg = "#3a3a3a" }
+active = { fg = "#ffffff", bg = "#292929", bold = true }
+inactive = { fg = "#cfcfcf" }
+
+[tasks]
+border = { fg = "#3a3a3a" }
+title = { fg = "#cfcfcf", bold = true }
+hovered = { fg = "#ffffff", bg = "#292929", bold = true }
+
+[help]
+on = { fg = "#ffffff", bold = true }
+run = { fg = "#b8b8b8" }
+desc = { fg = "#707070" }
+hovered = { bg = "#292929", bold = true }
+footer = { fg = "#0e0e0e", bg = "#cfcfcf" }
+
+# ---- file types: monochrome, differentiated by brightness + weight ----
+[filetype]
+rules = [
+  # directories: bold, like keywords
+  { url = "*/", fg = "#ffffff", bold = true },
+
+  # media
+  { mime = "image/*", fg = "#b8b8b8" },
+  { mime = "video/*", fg = "#c4c4c4" },
+  { mime = "audio/*", fg = "#c4c4c4" },
+
+  # archives
+  { mime = "application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "#a0a0a0" },
+
+  # documents
+  { mime = "application/{pdf,doc,rtf}", fg = "#d0d0d0" },
+
+  # executables / special
+  { url = "*", is = "exec", fg = "#e0e0e0", bold = true },
+  { url = "*", is = "link", fg = "#b8b8b8", italic = true },
+  { url = "*", is = "orphan", fg = "#525252", italic = true },
+
+  # dotfiles / junk
+  { url = ".*", fg = "#707070" },
+  { url = "*~", fg = "#525252" },
+
+  # fallback
+  { url = "*", fg = "#cfcfcf" },
+]
+
+# ---- icons: single tone ----
+[icon]
+globs = []
+dirs = []
+files = []
+exts = []
+conds = [
+  { if = "dir", text = "󰉋", fg = "#ffffff" },
+  { if = "link", text = "󰌷", fg = "#b8b8b8" },
+  { if = "exec", text = "", fg = "#e0e0e0" },
+  { if = "!dir", text = "󰈔", fg = "#a0a0a0" },
+]

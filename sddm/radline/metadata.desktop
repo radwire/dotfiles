@@ -1,0 +1,16 @@
+[SddmGreeterTheme]
+Name=radline
+Description=Machined industrial telemetry SDDM theme with 3D sculpted signal-red structural bulkhead (Qt6)
+Author=radline
+Copyright=(c) 2026
+License=MIT
+Type=sddm-theme
+Version=2.0
+Website=
+Screenshot=
+MainScript=Main.qml
+ConfigFile=theme.conf
+TranslationsDirectory=translations
+Theme-Id=radline
+Theme-API=2.0
+QtVersion=6

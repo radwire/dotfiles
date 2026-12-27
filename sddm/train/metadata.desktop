@@ -1,0 +1,6 @@
+[SddmGreeterTheme]
+Name=Train Arrived
+Type=sddm-theme
+MainScript=Main.qml
+Theme-Id=train
+QtVersion=6

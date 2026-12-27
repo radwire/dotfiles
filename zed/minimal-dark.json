@@ -1,0 +1,107 @@
+{
+  "$schema": "https://zed.dev/schema/themes/v0.2.0.json",
+  "name": "Minimal",
+  "author": "radwire",
+  "themes": [
+    {
+      "name": "Minimal Dark",
+      "appearance": "dark",
+      "style": {
+        "background": "#0e0e0e",
+        "surface.background": "#0e0e0e",
+        "elevated_surface.background": "#0e0e0e",
+        "title_bar.background": "#0e0e0e",
+        "title_bar.inactive_background": "#0e0e0e",
+        "toolbar.background": "#0e0e0e",
+        "tab_bar.background": "#0e0e0e",
+        "tab.inactive_background": "#0e0e0e",
+        "tab.active_background": "#cfcfcf14",
+        "status_bar.background": "#0e0e0e",
+        "panel.background": "#0e0e0e",
+        "panel.focused_border": "#00000000",
+        "pane.focused_border": "#00000000",
+        "editor.background": "#0e0e0e",
+        "editor.gutter.background": "#0e0e0e",
+        "editor.subheader.background": "#0e0e0e",
+        "terminal.background": "#0e0e0e",
+        "search.match_background": "#cfcfcf40",
+        "scrollbar.track.background": "#00000000",
+        "scrollbar.thumb.background": "#cfcfcf8c",
+        "scrollbar.thumb.hover_background": "#cfcfcfcc",
+        "scrollbar.thumb.border": "#00000000",
+        "scrollbar.track.border": "#00000000",
+
+        "border": "#00000000",
+        "border.variant": "#00000000",
+        "border.transparent": "#00000000",
+        "border.disabled": "#00000000",
+        "border.focused": "#cfcfcf",
+        "border.selected": "#00000000",
+        "pane_group.border": "#00000000",
+
+        "element.background": "#00000000",
+        "element.hover": "#cfcfcf14",
+        "element.active": "#cfcfcf24",
+        "element.selected": "#cfcfcf24",
+        "element.disabled": "#00000000",
+        "ghost_element.background": "#00000000",
+        "ghost_element.hover": "#cfcfcf14",
+        "ghost_element.active": "#cfcfcf24",
+        "ghost_element.selected": "#cfcfcf24",
+        "ghost_element.disabled": "#00000000",
+        "editor.active_line.background": "#cfcfcf14",
+        "editor.highlighted_line.background": "#cfcfcf14",
+        "editor.document_highlight.read_background": "#cfcfcf14",
+        "editor.document_highlight.write_background": "#cfcfcf24",
+
+        "text": "#cfcfcf",
+        "text.muted": "#cfcfcf8c",
+        "text.placeholder": "#cfcfcf8c",
+        "text.disabled": "#cfcfcf66",
+        "text.accent": "#cfcfcf",
+        "icon": "#cfcfcf",
+        "icon.muted": "#cfcfcf8c",
+        "icon.disabled": "#cfcfcf66",
+        "icon.accent": "#cfcfcf",
+        "editor.foreground": "#cfcfcf",
+        "editor.line_number": "#cfcfcf55",
+        "editor.active_line_number": "#cfcfcf",
+        "editor.invisible": "#cfcfcf33",
+        "editor.wrap_guide": "#cfcfcf14",
+        "editor.active_wrap_guide": "#cfcfcf24",
+        "link_text.hover": "#d3869b",
+
+        "terminal.foreground": "#cfcfcf",
+        "terminal.bright_foreground": "#ffffff",
+        "terminal.dim_foreground": "#cfcfcf8c",
+
+        "players": [
+          {
+            "cursor": "#cfcfcf",
+            "background": "#cfcfcf",
+            "selection": "#cfcfcf40"
+          }
+        ],
+
+        "syntax": {
+          "comment": { "color": "#cfcfcf80", "font_style": "italic" },
+          "comment.doc": { "color": "#cfcfcf80", "font_style": "italic" },
+          "keyword": { "color": "#cfcfcf", "font_weight": 700 },
+          "function": { "color": "#cfcfcf" },
+          "type": { "color": "#cfcfcf" },
+          "variable": { "color": "#cfcfcf" },
+          "property": { "color": "#cfcfcf" },
+          "string": { "color": "#cfcfcfb3" },
+          "string.escape": { "color": "#d3869b" },
+          "number": { "color": "#d3869b" },
+          "boolean": { "color": "#d3869b" },
+          "constant": { "color": "#d3869b" },
+          "punctuation": { "color": "#cfcfcf8c" },
+          "punctuation.bracket": { "color": "#cfcfcf8c" },
+          "punctuation.delimiter": { "color": "#cfcfcf8c" },
+          "operator": { "color": "#cfcfcf8c" }
+        }
+      }
+    }
+  ]
+}
