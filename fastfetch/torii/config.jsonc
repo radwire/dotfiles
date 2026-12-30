@@ -1,0 +1,125 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "file",
+    "source": "/data/data/com.termux/files/home/.config/fastfetch/torii_colored.txt",
+    "padding": {
+      "top": 0,
+      "left": 1,
+      "right": 2
+    },
+    "color": {
+      "1": "38;2;226;60;45",
+      "2": "38;2;140;25;35",
+      "3": "38;2;235;230;225",
+      "4": "38;2;255;120;80",
+      "5": "38;2;120;120;135"
+    }
+  },
+  "display": {
+    "separator": " "
+  },
+  "modules": [
+    {
+      "type": "custom",
+      "format": "{#38;2;235;230;225}┌─────────── Hardware ────────────┐"
+    },
+    {
+      "type": "command",
+      "key": " ├─ ",
+      "keyColor": "38;2;235;230;225",
+      "outputColor": "38;2;200;200;200",
+      "text": "fastfetch -c none -s cpu -l none --pipe | sed 's/^[^:]*: *//' | fold -s -w 29 | sed -n 1p"
+    },
+    {
+      "type": "command",
+      "key": " │   ",
+      "keyColor": "38;2;235;230;225",
+      "outputColor": "38;2;200;200;200",
+      "text": "fastfetch -c none -s cpu -l none --pipe | sed 's/^[^:]*: *//' | fold -s -w 29 | sed -n 2p"
+    },
+    {
+      "type": "gpu",
+      "key": " ├─ 󰍛",
+      "keyColor": "38;2;235;230;225",
+      "outputColor": "38;2;200;200;200",
+      "format": "{name}"
+    },
+    {
+      "type": "memory",
+      "key": " ├─ 󰘚",
+      "keyColor": "38;2;235;230;225",
+      "outputColor": "38;2;200;200;200"
+    },
+    {
+      "type": "disk",
+      "key": " └─ 󰋊",
+      "keyColor": "38;2;235;230;225",
+      "outputColor": "38;2;200;200;200",
+      "folders": "/storage/emulated",
+      "format": "{size-used} / {size-total} ({size-percentage})"
+    },
+    {
+      "type": "custom",
+      "format": "{#38;2;235;230;225}└─────────────────────────────────┘"
+    },
+    {
+      "type": "custom",
+      "format": "{#38;2;226;60;45}┌─────────── Software ────────────┐"
+    },
+    {
+      "type": "os",
+      "key": " ├─ 󰌽",
+      "keyColor": "38;2;226;60;45",
+      "outputColor": "38;2;200;200;200"
+    },
+    {
+      "type": "command",
+      "key": " ├─ ",
+      "keyColor": "38;2;226;60;45",
+      "outputColor": "38;2;200;200;200",
+      "text": "uname -sr | fold -w 29 | sed -n 1p"
+    },
+    {
+      "type": "command",
+      "key": " │   ",
+      "keyColor": "38;2;226;60;45",
+      "outputColor": "38;2;200;200;200",
+      "text": "uname -sr | fold -w 29 | sed -n 2p"
+    },
+    {
+      "type": "wm",
+      "key": " ├─ 󰨇",
+      "keyColor": "38;2;226;60;45",
+      "outputColor": "38;2;200;200;200"
+    },
+    {
+      "type": "terminal",
+      "key": " ├─ 󰞷",
+      "keyColor": "38;2;226;60;45",
+      "outputColor": "38;2;200;200;200"
+    },
+    {
+      "type": "shell",
+      "key": " ├─ 󰞷",
+      "keyColor": "38;2;226;60;45",
+      "outputColor": "38;2;200;200;200"
+    },
+    {
+      "type": "packages",
+      "key": " ├─ 󰏖",
+      "keyColor": "38;2;226;60;45",
+      "outputColor": "38;2;200;200;200"
+    },
+    {
+      "type": "uptime",
+      "key": " └─ 󰅐",
+      "keyColor": "38;2;226;60;45",
+      "outputColor": "38;2;200;200;200"
+    },
+    {
+      "type": "custom",
+      "format": "{#38;2;226;60;45}└─────────────────────────────────┘"
+    }
+  ]
+}
